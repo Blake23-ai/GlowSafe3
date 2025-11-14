@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GlowSafe</title>
+
+  <style>
+    body {
+      margin: 0;
+      background: #000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      font-family: Arial, sans-serif;
+    }
+
+    .title {
+      position: absolute;
+      top: 20px;
+      width: 100%;
+      text-align: center;
+      font-size: 42px;
+      font-weight: bold;
+      color: #1aff1a;
+      text-shadow: 0 0 10px #00ff66;
+      letter-spacing: 2px;
+    }
+
+    img {
+      width: 420px;
+      height: auto;
+      cursor: pointer;
+      border-radius: 12px;
+      box-shadow: 0 0 25px rgba(0,255,102,0.4);
+      border: 2px solid rgba(0,255,102,0.3);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="title">GlowSafe</div>
+
+  <!-- Replace product.jpg with your file -->
+  <a href="product.html">
+    <img src="product.jpg" alt="GlowSafe Arm Cuff">
+  </a>
+</body>
+</html>
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GlowSafe – Customize</title>
+
+  <style>
+    body {
+      margin: 0;
+      background: #000;
+      color: #e6ffe6;
+      font-family: Arial, sans-serif;
+      padding: 30px;
+    }
+
+    .title {
+      text-align: center;
+      font-size: 42px;
+      font-weight: bold;
+      color: #1aff1a;
+      text-shadow: 0 0 10px #00ff66;
+      margin-bottom: 25px;
+      letter-spacing: 2px;
+    }
+
+    .container {
+      max-width: 700px;
+      margin: auto;
+      padding: 25px;
+      background: rgba(0, 20, 0, 0.6);
+      border-radius: 16px;
+      border: 1px solid rgba(0,255,102,0.3);
+      box-shadow: 0 0 35px rgba(0,255,102,0.15);
+    }
+
+    label {
+      display: block;
+      margin-top: 18px;
+      margin-bottom: 6px;
+      font-size: 14px;
+      color: #9aff9a;
+    }
+
+    select, input {
+      width: 100%;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid rgba(0,255,102,0.25);
+      background: rgba(255,255,255,0.05);
+      color: #e6ffe6;
+    }
+
+    .price {
+      font-size: 22px;
+      font-weight: bold;
+      color: #00ff88;
+      text-shadow: 0 0 10px rgba(0,255,150,0.3);
+      margin-bottom: 20px;
+    }
+
+    button {
+      margin-top: 25px;
+      width: 100%;
+      padding: 14px;
+      font-size: 18px;
+      background: #00ff66;
+      border: none;
+      border-radius: 10px;
+      font-weight: bold;
+      cursor: pointer;
+      color: #003300;
+      box-shadow: 0 0 15px rgba(0,255,102,0.5);
+    }
+
+    button:hover {
+      background: #00ff88;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="title">GlowSafe</div>
+
+  <div class="container">
+
+    <div class="price">$15 - $20</div>
+
+    <label>Glow Color</label>
+    <select id="color">
+      <option value="green">Green</option>
+      <option value="pink">Pink</option>
+      <option value="orange">Orange</option>
+      <option value="yellow">Yellow</option>
+    </select>
+
+    <label>Diameter</label>
+    <select id="diameter">
+      <option value="3">3 inches</option>
+      <option value="5">5 inches</option>
+      <option value="7">7 inches</option>
+    </select>
+
+    <label>Embroidery Text</label>
+    <input type="text" id="embroidery" maxlength="20" placeholder="Type up to 20 characters">
+
+    <button onclick="order()">Add to Cart</button>
+
+  </div>
+
+  <script>
+    function order() {
+      const color = document.getElementById('color').value;
+      const diameter = document.getElementById('diameter').value;
+      const embroidery = document.getElementById('embroidery').value;
+
+      alert(
+        `Order Summary:\\n` +
+        `Glow Color: ${color}\\n` +
+        `Diameter: ${diameter} inches\\n` +
+        `Embroidery: ${embroidery || '(none)'}\\n` +
+        `Price: $15 - $20`
+      );
+    }
+  </script>
+
+</body>
+</html>
