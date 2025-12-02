@@ -1,180 +1,132 @@
-<!doctype html>
+<!-- index.html -->
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>GlowSafe</title>
-
   <style>
     body {
-      margin: 0;
-      background: #000;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      height: 100vh;
+      background: black;
+      color: #00ff80;
       font-family: Arial, sans-serif;
-    }
-
-    .title {
-      position: absolute;
-      top: 20px;
-      width: 100%;
       text-align: center;
-      font-size: 42px;
-      font-weight: bold;
-      color: #1aff1a;
-      text-shadow: 0 0 10px #00ff66;
-      letter-spacing: 2px;
+      padding: 40px;
     }
-
+    h1 {
+      font-size: 3rem;
+      text-shadow: 0 0 15px #00ff80;
+    }
     img {
-      width: 420px;
-      height: auto;
-      cursor: pointer;
+      width: 400px;
       border-radius: 12px;
-      box-shadow: 0 0 25px rgba(0,255,102,0.4);
-      border: 2px solid rgba(0,255,102,0.3);
+      cursor: pointer;
+      box-shadow: 0 0 25px #00ff80;
+      transition: 0.3s;
+    }
+    img:hover {
+      transform: scale(1.03);
+      box-shadow: 0 0 40px #00ff80;
     }
   </style>
 </head>
-
 <body>
-  <div class="title">GlowSafe</div>
-
-  <!-- Replace product.jpg with your file -->
-  <a href="product.html">
-    <img src="product.jpg" alt="GlowSafe Arm Cuff">
-  </a>
+  <h1>GlowSafe</h1>
+  <!-- Replace the src below with the correct filename if needed -->
+  <a href="product.html"><img src="glow_cuff.png" alt="Glow in the Dark Arm Cuff" /></a>
 </body>
 </html>
 
-<!doctype html>
+
+<!-- product.html -->
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>GlowSafe – Customize</title>
-
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GlowSafe - Customize</title>
   <style>
     body {
-      margin: 0;
-      background: #000;
-      color: #e6ffe6;
+      background: black;
+      color: #00ff80;
       font-family: Arial, sans-serif;
-      padding: 30px;
+      padding: 40px;
     }
-
-    .title {
+    h1 {
       text-align: center;
-      font-size: 42px;
-      font-weight: bold;
-      color: #1aff1a;
-      text-shadow: 0 0 10px #00ff66;
-      margin-bottom: 25px;
-      letter-spacing: 2px;
+      text-shadow: 0 0 15px #00ff80;
     }
-
     .container {
-      max-width: 700px;
+      max-width: 500px;
       margin: auto;
+      background: #0a0a0a;
       padding: 25px;
-      background: rgba(0, 20, 0, 0.6);
-      border-radius: 16px;
-      border: 1px solid rgba(0,255,102,0.3);
-      box-shadow: 0 0 35px rgba(0,255,102,0.15);
+      border-radius: 15px;
+      box-shadow: 0 0 25px #00ff80;
     }
-
     label {
       display: block;
       margin-top: 18px;
-      margin-bottom: 6px;
-      font-size: 14px;
-      color: #9aff9a;
+      font-size: 1.2rem;
     }
-
     select, input {
       width: 100%;
       padding: 10px;
+      margin-top: 8px;
       border-radius: 8px;
-      border: 1px solid rgba(0,255,102,0.25);
-      background: rgba(255,255,255,0.05);
-      color: #e6ffe6;
+      border: none;
+      font-size: 1rem;
     }
-
-    .price {
-      font-size: 22px;
-      font-weight: bold;
-      color: #00ff88;
-      text-shadow: 0 0 10px rgba(0,255,150,0.3);
-      margin-bottom: 20px;
-    }
-
     button {
-      margin-top: 25px;
+      margin-top: 20px;
       width: 100%;
-      padding: 14px;
-      font-size: 18px;
-      background: #00ff66;
+      padding: 12px;
+      font-size: 1.2rem;
+      background: #00ff80;
       border: none;
       border-radius: 10px;
-      font-weight: bold;
       cursor: pointer;
-      color: #003300;
-      box-shadow: 0 0 15px rgba(0,255,102,0.5);
+      font-weight: bold;
+      color: black;
     }
-
     button:hover {
-      background: #00ff88;
+      background: #00ffaa;
+      box-shadow: 0 0 20px #00ff80;
+    }
+    img {
+      width: 100%;
+      border-radius: 12px;
+      margin-bottom: 20px;
+      box-shadow: 0 0 25px #00ff80;
     }
   </style>
 </head>
-
 <body>
-
-  <div class="title">GlowSafe</div>
-
+  <h1>Customize Your GlowSafe Cuff</h1>
   <div class="container">
+    <img src="glow_cuff.png" alt="Glow Cuff" />
 
-    <div class="price">$15 - $20</div>
+    <p><strong>Price: $15 – $20</strong></p>
 
     <label>Glow Color</label>
-    <select id="color">
-      <option value="green">Green</option>
-      <option value="pink">Pink</option>
-      <option value="orange">Orange</option>
-      <option value="yellow">Yellow</option>
+    <select>
+      <option>Pink</option>
+      <option>Orange</option>
+      <option>Yellow</option>
+      <option>Green</option>
     </select>
 
     <label>Diameter</label>
-    <select id="diameter">
-      <option value="3">3 inches</option>
-      <option value="5">5 inches</option>
-      <option value="7">7 inches</option>
+    <select>
+      <option>3 inches</option>
+      <option>5 inches</option>
+      <option>7 inches</option>
     </select>
 
     <label>Embroidery Text</label>
-    <input type="text" id="embroidery" maxlength="20" placeholder="Type up to 20 characters">
+    <input type="text" maxlength="20" placeholder="Enter text..." />
 
-    <button onclick="order()">Add to Cart</button>
-
+    <button>Submit Custom Order</button>
   </div>
-
-  <script>
-    function order() {
-      const color = document.getElementById('color').value;
-      const diameter = document.getElementById('diameter').value;
-      const embroidery = document.getElementById('embroidery').value;
-
-      alert(
-        `Order Summary:\\n` +
-        `Glow Color: ${color}\\n` +
-        `Diameter: ${diameter} inches\\n` +
-        `Embroidery: ${embroidery || '(none)'}\\n` +
-        `Price: $15 - $20`
-      );
-    }
-  </script>
-
 </body>
 </html>
